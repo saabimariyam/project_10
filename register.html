@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="loginPage registerPage">
+        <form class="container">
+
+            <h3 class="headline">Sign Up</h3>
+
+            <!-- Username -->
+            <div class="input-box">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" placeholder="Username" required>
+            </div>
+
+            <!-- Email -->
+            <div class="input-box">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" placeholder="Email address" required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Password" required>
+                <span class="toggle" onclick="togglePassword('password','eye1')">
+                    <i class="fa-regular fa-eye eye" id="eye1"></i>
+                </span>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                <span class="toggle" onclick="togglePassword('confirmPassword','eye2')">
+                    <i class="fa-regular fa-eye eye" id="eye2"></i>
+                </span>
+            </div>
+
+            <button type="submit" class="login">Register</button>
+        </form>
+
+        <p class="textline">
+            Already have an account?
+            <a href="index.html" class="singin">Sign In</a>
+        </p>
+    </div>
+
+    <script>
+
+        function togglePassword(inputId, iconId) {
+            const pass = document.getElementById(inputId);
+            const icon = document.getElementById(iconId);
+
+            if (pass.type === "password") {
+                pass.type = "text";
+                icon.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                pass.type = "password";
+                icon.classList.replace("fa-eye-slash", "fa-eye");
+            }
+        }
+    </script>
+
+</body>
+
+</html>

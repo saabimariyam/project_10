@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login_page</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="loginPage">
+        <form class="container">
+
+            <h3 class="headline">Sign In</h3>
+
+            <!-- Email -->
+            <div class="input-box">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" placeholder="Email address" required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-box">
+                <i class="fa-solid fa-lock pass"></i>
+                <input type="password" id="password" placeholder="Password" required>
+
+
+                <span class="toggle" onclick="togglePassword()">
+                    <i class="fa-regular fa-eye eye" id="eyeIcon"></i>
+                </span>
+            </div>
+
+
+            <button type="submit" class="login">Login</button>
+        </form>
+
+        <p class="textline">
+            Don’t have an account?
+            <a href="register.html" class="singin">Sign Up</a>
+        </p>
+    </div>
+
+    <script>
+        function togglePassword() {
+            const pass = document.getElementById("password");
+            const icon = document.getElementById("eyeIcon");
+
+            if (pass.type === "password") {
+                pass.type = "text";
+                icon.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                pass.type = "password";
+                icon.classList.replace("fa-eye-slash", "fa-eye");
+            }
+        }
+
+    </script>
+
+
+</body>
+
+</html>

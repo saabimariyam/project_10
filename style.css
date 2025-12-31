@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6f9;
+}
+
+.loginPage {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 32px 30px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.headline {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 24px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+/* left icon */
+.input-box .pass {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.input-box i {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.input-box .eye {
+    position: absolute;
+    top: -6px;
+    left: 14px;
+    transform: translateX(-200%);
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* input */
+.input-box input {
+    width: 100%;
+    padding: 12px 44px 12px 42px;
+    /* RIGHT SPACE FOR EYE */
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+/* toggle eye */
+.toggle {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    /* INSIDE INPUT */
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.input-box input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Button */
+.login {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login:hover {
+    background: #1d4ed8;
+}
+
+.textline {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.singin {
+    color: #2563eb;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.singin:hover {
+    text-decoration: underline;
+}
